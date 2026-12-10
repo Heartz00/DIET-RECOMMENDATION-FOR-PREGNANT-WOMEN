@@ -1,5 +1,5 @@
 brotlipy==0.7.0
-certifi==2021.5.30
+certifi==2026.10.18
 click==8.1.3
 dill==0.3.6
 Flask==2.2.2
